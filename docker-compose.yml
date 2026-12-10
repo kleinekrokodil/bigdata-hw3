@@ -17,6 +17,7 @@ x-hadoop: &hadoop
   restart: unless-stopped
 
 services:
+  # ---------------------------------------------------------------- часть 1
   namenode:
     <<: *hadoop
     container_name: hw-namenode
@@ -80,7 +81,6 @@ services:
       - datanode3-data:/hadoop/dfs/data
 
   # Одноразовый init-сервис: генерация CSV и загрузка в HDFS.
-
   hdfs-init:
     <<: *hadoop
     container_name: hw-hdfs-init
@@ -101,7 +101,6 @@ services:
     restart: "no"
 
   # Две MapReduce-задачи: с combiner и без. Запускаются после загрузки данных.
-
   mr-combiner:
     <<: *hadoop
     container_name: hw-mr-combiner
@@ -133,7 +132,6 @@ services:
     restart: "no"
 
   # ---------------------------------------------------------------- часть 2
-
   clickhouse:
     image: clickhouse/clickhouse-server:26.11.16.15
     container_name: hw-clickhouse
@@ -171,6 +169,36 @@ services:
       start_period: 30s
 
   # ---------------------------------------------------------------- часть 3
+  redis:
+    image: redis:7.4-alpine
+    container_name: hw-redis
+    hostname: redis
+    command: ["redis-server", "/usr/local/etc/redis/redis.conf"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./part3-redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Нагрузочный сценарий можно запускать и с хоста (go run ./cmd/leaderboard),
+  # и из контейнера:
+  #   docker compose --profile tools run --rm loadgen run -ops 50000 -addr redis:6379
+  loadgen:
+    build:
+      context: .
+      target: tools
+    image: bigdata-hw3-tools:local
+    container_name: hw-loadgen
+    profiles: ["tools"]
+    depends_on:
+      redis:
+        condition: service_healthy
+    entrypoint: ["/usr/local/bin/leaderboard"]
 
 volumes:
   namenode-data:
@@ -178,3 +206,4 @@ volumes:
   datanode2-data:
   datanode3-data:
   clickhouse-data:
+  redis-data:

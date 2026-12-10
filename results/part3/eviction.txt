@@ -1,0 +1,30 @@
+﻿
+=== Redis: вытеснение при maxmemory 128 МБ ===
+
+=== Часть 3. Redis: заполняем память, чтобы сработало вытеснение ===
+ключей 200 000 по 1024 байт (примерно 195 МБ данных)
+
+
+готово за 3.005s, записано 200 000 ключей
+
+=== Часть 3. Redis: конфигурация и память ===
+
+конфиг:
+  maxmemory          = 134217728
+  maxmemory-policy   = allkeys-lru
+  appendonly         = yes
+  appendfsync        = everysec
+
+память и вытеснение:
+  used_memory_human      = 128.00M
+  used_memory_peak_human = 132.00M
+  maxmemory_human        = 128.00M
+  mem_fragmentation_ratio = 1.10
+  evicted_keys           = 101292
+  expired_keys           = 0
+  keyspace_hits          = 9903
+  keyspace_misses        = 0
+  aof_enabled            = 1
+  aof_last_write_status  = ok
+  dbsize                 = 98709
+  zcard(leaderboard:global) = 0

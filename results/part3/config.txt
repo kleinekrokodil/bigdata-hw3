@@ -1,0 +1,24 @@
+﻿
+=== Redis: конфигурация и память ===
+
+=== Часть 3. Redis: конфигурация и память ===
+
+конфиг:
+  maxmemory          = 134217728
+  maxmemory-policy   = allkeys-lru
+  appendonly         = yes
+  appendfsync        = everysec
+
+память и вытеснение:
+  used_memory_human      = 2.11M
+  used_memory_peak_human = 4.24M
+  maxmemory_human        = 128.00M
+  mem_fragmentation_ratio = 5.08
+  evicted_keys           = 0
+  expired_keys           = 0
+  keyspace_hits          = 9902
+  keyspace_misses        = 0
+  aof_enabled            = 1
+  aof_last_write_status  = ok
+  dbsize                 = 1
+  zcard(leaderboard:global) = 9813

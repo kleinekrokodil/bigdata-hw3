@@ -33,3 +33,10 @@ RUN chmod 0755 /opt/hw/bin/* /opt/hw/scripts/*.sh \
  && ln -sf /opt/hw/bin/eventsjob /usr/local/bin/eventsjob
 
 ENV PATH=/opt/hadoop/bin:/opt/hadoop/sbin:/opt/hw/bin:${PATH}
+
+# Маленький образ для нагрузочного сценария Redis (docker compose run --rm loadgen).
+FROM alpine:3.20 AS tools
+
+COPY --from=build /out/ /usr/local/bin/
+
+ENTRYPOINT ["/usr/local/bin/leaderboard"]
