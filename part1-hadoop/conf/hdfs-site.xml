@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  hdfs-site.xml: параметры, которые важны для задания.
+  Монтируется в /opt/hadoop/etc/hadoop/hdfs-site.xml.
+-->
+<configuration>
+    <!-- Три реплики: файл целиком лежит на всех трёх DataNode -->
+    <property>
+        <name>dfs.replication</name>
+        <value>3</value>
+    </property>
+
+    <!-- 32 МБ на блок: файл в 210 МБ разбивается на 7 блоков -->
+    <property>
+        <name>dfs.blocksize</name>
+        <value>33554432</value>
+    </property>
+
+    <!-- Каталоги метаданных и данных (совпадают с именованными volume-ами) -->
+    <property>
+        <name>dfs.namenode.name.dir</name>
+        <value>file:///hadoop/dfs/name</value>
+    </property>
+    <property>
+        <name>dfs.datanode.data.dir</name>
+        <value>file:///hadoop/dfs/data</value>
+    </property>
+
+    <!-- Ускоряем демонстрацию: без этого NameNode замечает упавший
+         DataNode через ~10 минут, а эксперимент из задания столько не ждёт -->
+    <property>
+        <name>dfs.namenode.heartbeat.recheck-interval</name>
+        <value>3000</value>
+    </property>
+    <property>
+        <name>dfs.namenode.safemode.extension</name>
+        <value>0</value>
+    </property>
+
+    <!-- В docker hostname контейнера и его IP не связаны так, как ожидает
+         проверка регистрации DataNode -->
+    <property>
+        <name>dfs.namenode.datanode.registration.ip-hostname-check</name>
+        <value>false</value>
+    </property>
+    <property>
+        <name>dfs.client.use.datanode.hostname</name>
+        <value>true</value>
+    </property>
+
+    <!-- WebHDFS пригодится, чтобы посмотреть файл через HTTP -->
+    <property>
+        <name>dfs.webhdfs.enabled</name>
+        <value>true</value>
+    </property>
+
+    <!-- Учебный кластер: не мешаем себе правами на файлы -->
+    <property>
+        <name>dfs.permissions.enabled</name>
+        <value>false</value>
+    </property>
+</configuration>

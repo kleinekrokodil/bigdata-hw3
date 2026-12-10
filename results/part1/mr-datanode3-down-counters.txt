@@ -1,0 +1,759 @@
+2026-12-11 14:47:09 WARN  MetricsSystemImpl:151 - JobTracker metrics system already initialized!
+2026-12-11 14:47:10 INFO  FileInputFormat:267 - Total input files to process : 1
+2026-12-11 14:47:10 INFO  JobSubmitter:203 - number of splits:7
+2026-12-11 14:47:11 INFO  JobSubmitter:299 - Submitting tokens for job: job_local1672966081_0001
+2026-12-11 14:47:11 INFO  JobSubmitter:300 - Executing with tokens: []
+2026-12-11 14:47:11 INFO  LocalDistributedCacheManager:198 - Creating symlink: /tmp/hadoop-root/mapred/local/job_local1672966081_0001_589bced3-579d-42c5-8eb9-ecf94988cd13/eventsjob <- /opt/hadoop/eventsjob
+2026-12-11 14:47:11 INFO  LocalDistributedCacheManager:162 - Localized file:/opt/hw/bin/eventsjob as file:/tmp/hadoop-root/mapred/local/job_local1672966081_0001_589bced3-579d-42c5-8eb9-ecf94988cd13/eventsjob
+2026-12-11 14:47:12 INFO  Job:1681 - The url to track the job: http://localhost:8080/
+2026-12-11 14:47:12 INFO  Job:1726 - Running job: job_local1672966081_0001
+2026-12-11 14:47:12 INFO  LocalJobRunner:501 - OutputCommitter set in config null
+2026-12-11 14:47:12 INFO  LocalJobRunner:519 - OutputCommitter is org.apache.hadoop.mapred.FileOutputCommitter
+2026-12-11 14:47:12 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:12 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:12 INFO  LocalJobRunner:478 - Waiting for map tasks
+2026-12-11 14:47:12 INFO  LocalJobRunner:252 - Starting task: attempt_local1672966081_0001_m_000000_0
+2026-12-11 14:47:12 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:12 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:12 INFO  Task:626 -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-11 14:47:12 INFO  MapTask:498 - Processing split: hdfs://namenode:9000/data/events/events.csv:0+33554432
+2026-12-11 14:47:12 INFO  MapTask:452 - numReduceTasks: 1
+2026-12-11 14:47:12 INFO  MapTask:1230 - (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-11 14:47:12 INFO  MapTask:1023 - mapreduce.task.io.sort.mb: 100
+2026-12-11 14:47:12 INFO  MapTask:1024 - soft limit at 83886080
+2026-12-11 14:47:12 INFO  MapTask:1025 - bufstart = 0; bufvoid = 104857600
+2026-12-11 14:47:12 INFO  MapTask:1026 - kvstart = 26214396; length = 6553600
+2026-12-11 14:47:12 INFO  MapTask:410 - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-11 14:47:12 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, mapper]
+2026-12-11 14:47:12 INFO  deprecation:1462 - mapred.work.output.dir is deprecated. Instead, use mapreduce.task.output.dir
+2026-12-11 14:47:12 INFO  deprecation:1462 - mapred.local.dir is deprecated. Instead, use mapreduce.cluster.local.dir
+2026-12-11 14:47:12 INFO  deprecation:1462 - map.input.file is deprecated. Instead, use mapreduce.map.input.file
+2026-12-11 14:47:12 INFO  deprecation:1462 - map.input.length is deprecated. Instead, use mapreduce.map.input.length
+2026-12-11 14:47:12 INFO  deprecation:1462 - mapred.job.id is deprecated. Instead, use mapreduce.job.id
+2026-12-11 14:47:12 INFO  deprecation:1462 - mapred.task.partition is deprecated. Instead, use mapreduce.task.partition
+2026-12-11 14:47:12 INFO  deprecation:1462 - map.input.start is deprecated. Instead, use mapreduce.map.input.start
+2026-12-11 14:47:12 INFO  deprecation:1462 - mapred.task.is.map is deprecated. Instead, use mapreduce.task.ismap
+2026-12-11 14:47:12 INFO  deprecation:1462 - mapred.task.id is deprecated. Instead, use mapreduce.task.attempt.id
+2026-12-11 14:47:12 INFO  deprecation:1462 - mapred.tip.id is deprecated. Instead, use mapreduce.task.id
+2026-12-11 14:47:12 INFO  deprecation:1462 - mapred.skip.on is deprecated. Instead, use mapreduce.job.skiprecords
+2026-12-11 14:47:12 INFO  deprecation:1462 - user.name is deprecated. Instead, use mapreduce.job.user.name
+2026-12-11 14:47:13 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:13 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:13 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:13 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:13 INFO  PipeMapRed:396 - Records R/W=8531/1
+2026-12-11 14:47:13 INFO  Job:1747 - Job job_local1672966081_0001 running in uber mode : false
+2026-12-11 14:47:13 INFO  PipeMapRed:554 - R/W/S=10000/151/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:13 INFO  Job:1754 -  map 0% reduce 0%
+2026-12-11 14:47:14 INFO  PipeMapRed:554 - R/W/S=100000/93277/0 in:100000=100000/1 [rec/s] out:93277=93277/1 [rec/s]
+2026-12-11 14:47:14 INFO  PipeMapRed:554 - R/W/S=200000/194476/0 in:200000=200000/1 [rec/s] out:194476=194476/1 [rec/s]
+2026-12-11 14:47:15 INFO  PipeMapRed:554 - R/W/S=300000/294709/0 in:150000=300000/2 [rec/s] out:147354=294709/2 [rec/s]
+2026-12-11 14:47:15 INFO  PipeMapRed:554 - R/W/S=400000/393065/0 in:200000=400000/2 [rec/s] out:196532=393065/2 [rec/s]
+2026-12-11 14:47:15 INFO  PipeMapRed:554 - R/W/S=500000/491307/0 in:250000=500000/2 [rec/s] out:245653=491307/2 [rec/s]
+2026-12-11 14:47:15 INFO  PipeMapRed:554 - R/W/S=600000/594433/0 in:300000=600000/2 [rec/s] out:297216=594433/2 [rec/s]
+2026-12-11 14:47:16 INFO  PipeMapRed:554 - R/W/S=700000/692759/0 in:233333=700000/3 [rec/s] out:230919=692759/3 [rec/s]
+2026-12-11 14:47:16 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:16 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:16 INFO  LocalJobRunner:634 - 
+2026-12-11 14:47:16 INFO  MapTask:1487 - Starting flush of map output
+2026-12-11 14:47:16 INFO  MapTask:1509 - Spilling map output
+2026-12-11 14:47:16 INFO  MapTask:1510 - bufstart = 0; bufend = 9920140; bufvoid = 104857600
+2026-12-11 14:47:16 INFO  MapTask:1512 - kvstart = 26214396(104857584); kvend = 23239720(92958880); length = 2974677/6553600
+2026-12-11 14:47:16 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, combiner]
+2026-12-11 14:47:16 INFO  deprecation:1462 - mapred.skip.map.auto.incr.proc.count is deprecated. Instead, use mapreduce.map.skip.proc-count.auto-incr
+2026-12-11 14:47:16 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:16 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:16 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:16 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:16 INFO  PipeMapRed:554 - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:16 INFO  PipeMapRed:554 - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:396 - Records R/W=743670/1
+2026-12-11 14:47:17 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:17 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:17 INFO  MapTask:1710 - Finished spill 0
+2026-12-11 14:47:17 INFO  Task:1244 - Task:attempt_local1672966081_0001_m_000000_0 is done. And is in the process of committing
+2026-12-11 14:47:17 INFO  LocalJobRunner:634 - Records R/W=743670/1
+2026-12-11 14:47:17 INFO  Task:1380 - Task 'attempt_local1672966081_0001_m_000000_0' done.
+2026-12-11 14:47:17 INFO  Task:1276 - Final Counters for attempt_local1672966081_0001_m_000000_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=1740327
+		FILE: Number of bytes written=2477722
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=33685504
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=5
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=744370
+		Map output records=743670
+		Map output bytes=9920140
+		Map output materialized bytes=130
+		Input split bytes=95
+		Combine input records=743670
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=126
+		Total committed heap usage (bytes)=204472320
+	Events
+		Malformed=700
+	File Input Format Counters 
+		Bytes Read=33685504
+2026-12-11 14:47:17 INFO  LocalJobRunner:277 - Finishing task: attempt_local1672966081_0001_m_000000_0
+2026-12-11 14:47:17 INFO  LocalJobRunner:252 - Starting task: attempt_local1672966081_0001_m_000001_0
+2026-12-11 14:47:17 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:17 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:17 INFO  Task:626 -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-11 14:47:17 INFO  MapTask:498 - Processing split: hdfs://namenode:9000/data/events/events.csv:33554432+33554432
+2026-12-11 14:47:17 INFO  MapTask:452 - numReduceTasks: 1
+2026-12-11 14:47:17 INFO  MapTask:1230 - (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-11 14:47:17 INFO  MapTask:1023 - mapreduce.task.io.sort.mb: 100
+2026-12-11 14:47:17 INFO  MapTask:1024 - soft limit at 83886080
+2026-12-11 14:47:17 INFO  MapTask:1025 - bufstart = 0; bufvoid = 104857600
+2026-12-11 14:47:17 INFO  MapTask:1026 - kvstart = 26214396; length = 6553600
+2026-12-11 14:47:17 INFO  MapTask:410 - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-11 14:47:17 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, mapper]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:17 INFO  PipeMapRed:396 - Records R/W=7023/1
+2026-12-11 14:47:17 INFO  PipeMapRed:554 - R/W/S=10000/4917/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:18 INFO  Job:1754 -  map 100% reduce 0%
+2026-12-11 14:47:18 INFO  PipeMapRed:554 - R/W/S=100000/93457/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:18 INFO  PipeMapRed:554 - R/W/S=200000/192736/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:18 INFO  PipeMapRed:554 - R/W/S=300000/294909/0 in:300000=300000/1 [rec/s] out:294909=294909/1 [rec/s]
+2026-12-11 14:47:19 INFO  PipeMapRed:554 - R/W/S=400000/394374/0 in:400000=400000/1 [rec/s] out:394397=394397/1 [rec/s]
+2026-12-11 14:47:19 INFO  PipeMapRed:554 - R/W/S=500000/496336/0 in:500000=500000/1 [rec/s] out:496336=496336/1 [rec/s]
+2026-12-11 14:47:20 INFO  PipeMapRed:554 - R/W/S=600000/594547/0 in:300000=600000/2 [rec/s] out:297273=594547/2 [rec/s]
+2026-12-11 14:47:20 INFO  PipeMapRed:554 - R/W/S=700000/692807/0 in:350000=700000/2 [rec/s] out:346403=692807/2 [rec/s]
+2026-12-11 14:47:20 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:20 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:20 INFO  LocalJobRunner:634 - 
+2026-12-11 14:47:20 INFO  MapTask:1487 - Starting flush of map output
+2026-12-11 14:47:20 INFO  MapTask:1509 - Spilling map output
+2026-12-11 14:47:20 INFO  MapTask:1510 - bufstart = 0; bufend = 9745949; bufvoid = 104857600
+2026-12-11 14:47:20 INFO  MapTask:1512 - kvstart = 26214396(104857584); kvend = 23291632(93166528); length = 2922765/6553600
+2026-12-11 14:47:20 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, combiner]
+2026-12-11 14:47:20 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:20 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:20 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:20 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:20 INFO  PipeMapRed:554 - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:20 INFO  PipeMapRed:554 - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  Job:1754 -  map 14% reduce 0%
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:396 - Records R/W=730692/1
+2026-12-11 14:47:21 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:21 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:21 INFO  MapTask:1710 - Finished spill 0
+2026-12-11 14:47:21 INFO  Task:1244 - Task:attempt_local1672966081_0001_m_000001_0 is done. And is in the process of committing
+2026-12-11 14:47:21 INFO  LocalJobRunner:634 - Records R/W=730692/1
+2026-12-11 14:47:21 INFO  Task:1380 - Task 'attempt_local1672966081_0001_m_000001_0' done.
+2026-12-11 14:47:21 INFO  Task:1276 - Final Counters for attempt_local1672966081_0001_m_000001_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=1741015
+		FILE: Number of bytes written=2477884
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=67371008
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=7
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=731432
+		Map output records=730692
+		Map output bytes=9745949
+		Map output materialized bytes=130
+		Input split bytes=95
+		Combine input records=730692
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=32
+		Total committed heap usage (bytes)=310378496
+	Events
+		Malformed=740
+	File Input Format Counters 
+		Bytes Read=33685504
+2026-12-11 14:47:21 INFO  LocalJobRunner:277 - Finishing task: attempt_local1672966081_0001_m_000001_0
+2026-12-11 14:47:21 INFO  LocalJobRunner:252 - Starting task: attempt_local1672966081_0001_m_000002_0
+2026-12-11 14:47:21 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:21 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:21 INFO  Task:626 -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-11 14:47:21 INFO  MapTask:498 - Processing split: hdfs://namenode:9000/data/events/events.csv:67108864+33554432
+2026-12-11 14:47:21 INFO  MapTask:452 - numReduceTasks: 1
+2026-12-11 14:47:21 INFO  MapTask:1230 - (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-11 14:47:21 INFO  MapTask:1023 - mapreduce.task.io.sort.mb: 100
+2026-12-11 14:47:21 INFO  MapTask:1024 - soft limit at 83886080
+2026-12-11 14:47:21 INFO  MapTask:1025 - bufstart = 0; bufvoid = 104857600
+2026-12-11 14:47:21 INFO  MapTask:1026 - kvstart = 26214396; length = 6553600
+2026-12-11 14:47:21 INFO  MapTask:410 - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-11 14:47:21 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, mapper]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:21 INFO  PipeMapRed:396 - Records R/W=8509/1
+2026-12-11 14:47:21 INFO  PipeMapRed:554 - R/W/S=10000/4916/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:22 INFO  PipeMapRed:554 - R/W/S=100000/93419/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:22 INFO  Job:1754 -  map 100% reduce 0%
+2026-12-11 14:47:22 INFO  PipeMapRed:554 - R/W/S=200000/191748/0 in:200000=200000/1 [rec/s] out:191748=191748/1 [rec/s]
+2026-12-11 14:47:23 INFO  PipeMapRed:554 - R/W/S=300000/289994/0 in:300000=300000/1 [rec/s] out:289994=289994/1 [rec/s]
+2026-12-11 14:47:23 INFO  PipeMapRed:554 - R/W/S=400000/393233/0 in:400000=400000/1 [rec/s] out:393233=393233/1 [rec/s]
+2026-12-11 14:47:23 INFO  PipeMapRed:554 - R/W/S=500000/496452/0 in:250000=500000/2 [rec/s] out:248226=496452/2 [rec/s]
+2026-12-11 14:47:24 INFO  PipeMapRed:554 - R/W/S=600000/594745/0 in:300000=600000/2 [rec/s] out:297372=594745/2 [rec/s]
+2026-12-11 14:47:24 INFO  PipeMapRed:554 - R/W/S=700000/692961/0 in:350000=700000/2 [rec/s] out:346480=692961/2 [rec/s]
+2026-12-11 14:47:24 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:24 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:24 INFO  LocalJobRunner:634 - 
+2026-12-11 14:47:24 INFO  MapTask:1487 - Starting flush of map output
+2026-12-11 14:47:24 INFO  MapTask:1509 - Spilling map output
+2026-12-11 14:47:24 INFO  MapTask:1510 - bufstart = 0; bufend = 9670175; bufvoid = 104857600
+2026-12-11 14:47:24 INFO  MapTask:1512 - kvstart = 26214396(104857584); kvend = 23313660(93254640); length = 2900737/6553600
+2026-12-11 14:47:24 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, combiner]
+2026-12-11 14:47:24 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:24 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:24 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:24 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:24 INFO  PipeMapRed:554 - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:24 INFO  PipeMapRed:554 - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  Job:1754 -  map 29% reduce 0%
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:396 - Records R/W=725185/1
+2026-12-11 14:47:25 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:25 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:25 INFO  MapTask:1710 - Finished spill 0
+2026-12-11 14:47:25 INFO  Task:1244 - Task:attempt_local1672966081_0001_m_000002_0 is done. And is in the process of committing
+2026-12-11 14:47:25 INFO  LocalJobRunner:634 - Records R/W=725185/1
+2026-12-11 14:47:25 INFO  Task:1380 - Task 'attempt_local1672966081_0001_m_000002_0' done.
+2026-12-11 14:47:25 INFO  Task:1276 - Final Counters for attempt_local1672966081_0001_m_000002_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=1741703
+		FILE: Number of bytes written=2478046
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=101056512
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=9
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=725936
+		Map output records=725185
+		Map output bytes=9670175
+		Map output materialized bytes=130
+		Input split bytes=95
+		Combine input records=725185
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=27
+		Total committed heap usage (bytes)=416284672
+	Events
+		Malformed=751
+	File Input Format Counters 
+		Bytes Read=33685504
+2026-12-11 14:47:25 INFO  LocalJobRunner:277 - Finishing task: attempt_local1672966081_0001_m_000002_0
+2026-12-11 14:47:25 INFO  LocalJobRunner:252 - Starting task: attempt_local1672966081_0001_m_000003_0
+2026-12-11 14:47:25 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:25 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:25 INFO  Task:626 -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-11 14:47:25 INFO  MapTask:498 - Processing split: hdfs://namenode:9000/data/events/events.csv:100663296+33554432
+2026-12-11 14:47:25 INFO  MapTask:452 - numReduceTasks: 1
+2026-12-11 14:47:25 INFO  MapTask:1230 - (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-11 14:47:25 INFO  MapTask:1023 - mapreduce.task.io.sort.mb: 100
+2026-12-11 14:47:25 INFO  MapTask:1024 - soft limit at 83886080
+2026-12-11 14:47:25 INFO  MapTask:1025 - bufstart = 0; bufvoid = 104857600
+2026-12-11 14:47:25 INFO  MapTask:1026 - kvstart = 26214396; length = 6553600
+2026-12-11 14:47:25 INFO  MapTask:410 - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-11 14:47:25 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, mapper]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:396 - Records R/W=8504/1
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=10000/1/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:25 INFO  PipeMapRed:554 - R/W/S=100000/93386/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:26 INFO  PipeMapRed:554 - R/W/S=200000/196442/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:26 INFO  PipeMapRed:554 - R/W/S=300000/294750/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:26 INFO  Job:1754 -  map 100% reduce 0%
+2026-12-11 14:47:26 INFO  PipeMapRed:554 - R/W/S=400000/392984/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:26 INFO  PipeMapRed:554 - R/W/S=500000/494100/0 in:500000=500000/1 [rec/s] out:494100=494100/1 [rec/s]
+2026-12-11 14:47:26 INFO  PipeMapRed:554 - R/W/S=600000/594432/0 in:600000=600000/1 [rec/s] out:594432=594432/1 [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=700000/692696/0 in:700000=700000/1 [rec/s] out:692696=692696/1 [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:27 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:27 INFO  LocalJobRunner:634 - 
+2026-12-11 14:47:27 INFO  MapTask:1487 - Starting flush of map output
+2026-12-11 14:47:27 INFO  MapTask:1509 - Spilling map output
+2026-12-11 14:47:27 INFO  MapTask:1510 - bufstart = 0; bufend = 9673698; bufvoid = 104857600
+2026-12-11 14:47:27 INFO  MapTask:1512 - kvstart = 26214396(104857584); kvend = 23313648(93254592); length = 2900749/6553600
+2026-12-11 14:47:27 INFO  Job:1754 -  map 43% reduce 0%
+2026-12-11 14:47:27 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, combiner]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:27 INFO  PipeMapRed:554 - R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:28 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:28 INFO  PipeMapRed:396 - Records R/W=725188/1
+2026-12-11 14:47:28 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:28 INFO  MapTask:1710 - Finished spill 0
+2026-12-11 14:47:28 INFO  Task:1244 - Task:attempt_local1672966081_0001_m_000003_0 is done. And is in the process of committing
+2026-12-11 14:47:28 INFO  LocalJobRunner:634 - Records R/W=725188/1
+2026-12-11 14:47:28 INFO  Task:1380 - Task 'attempt_local1672966081_0001_m_000003_0' done.
+2026-12-11 14:47:28 INFO  Task:1276 - Final Counters for attempt_local1672966081_0001_m_000003_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=1742391
+		FILE: Number of bytes written=2478208
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=134742016
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=725859
+		Map output records=725188
+		Map output bytes=9673698
+		Map output materialized bytes=130
+		Input split bytes=95
+		Combine input records=725188
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=5
+		Total committed heap usage (bytes)=416284672
+	Events
+		Malformed=671
+	File Input Format Counters 
+		Bytes Read=33685504
+2026-12-11 14:47:28 INFO  LocalJobRunner:277 - Finishing task: attempt_local1672966081_0001_m_000003_0
+2026-12-11 14:47:28 INFO  LocalJobRunner:252 - Starting task: attempt_local1672966081_0001_m_000004_0
+2026-12-11 14:47:28 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:28 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:28 INFO  Task:626 -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-11 14:47:28 INFO  MapTask:498 - Processing split: hdfs://namenode:9000/data/events/events.csv:134217728+33554432
+2026-12-11 14:47:28 INFO  MapTask:452 - numReduceTasks: 1
+2026-12-11 14:47:28 INFO  MapTask:1230 - (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-11 14:47:28 INFO  MapTask:1023 - mapreduce.task.io.sort.mb: 100
+2026-12-11 14:47:28 INFO  MapTask:1024 - soft limit at 83886080
+2026-12-11 14:47:28 INFO  MapTask:1025 - bufstart = 0; bufvoid = 104857600
+2026-12-11 14:47:28 INFO  MapTask:1026 - kvstart = 26214396; length = 6553600
+2026-12-11 14:47:28 INFO  MapTask:410 - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-11 14:47:28 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, mapper]
+2026-12-11 14:47:28 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:28 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:28 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:28 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:28 INFO  PipeMapRed:396 - Records R/W=8508/1
+2026-12-11 14:47:28 INFO  PipeMapRed:554 - R/W/S=10000/4907/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:28 INFO  Job:1754 -  map 100% reduce 0%
+2026-12-11 14:47:28 INFO  PipeMapRed:554 - R/W/S=100000/93357/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:28 INFO  PipeMapRed:554 - R/W/S=200000/191634/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:28 INFO  PipeMapRed:554 - R/W/S=300000/292629/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:29 INFO  PipeMapRed:554 - R/W/S=400000/393079/0 in:400000=400000/1 [rec/s] out:393079=393079/1 [rec/s]
+2026-12-11 14:47:29 INFO  PipeMapRed:554 - R/W/S=500000/492902/0 in:500000=500000/1 [rec/s] out:492902=492902/1 [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=600000/594547/0 in:600000=600000/1 [rec/s] out:594547=594547/1 [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=700000/692812/0 in:350000=700000/2 [rec/s] out:346406=692812/2 [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:30 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:30 INFO  LocalJobRunner:634 - 
+2026-12-11 14:47:30 INFO  MapTask:1487 - Starting flush of map output
+2026-12-11 14:47:30 INFO  MapTask:1509 - Spilling map output
+2026-12-11 14:47:30 INFO  MapTask:1510 - bufstart = 0; bufend = 9672056; bufvoid = 104857600
+2026-12-11 14:47:30 INFO  MapTask:1512 - kvstart = 26214396(104857584); kvend = 23313632(93254528); length = 2900765/6553600
+2026-12-11 14:47:30 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, combiner]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:30 INFO  PipeMapRed:554 - R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:31 INFO  PipeMapRed:554 - R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:31 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:31 INFO  PipeMapRed:396 - Records R/W=725192/1
+2026-12-11 14:47:31 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:31 INFO  MapTask:1710 - Finished spill 0
+2026-12-11 14:47:31 INFO  Task:1244 - Task:attempt_local1672966081_0001_m_000004_0 is done. And is in the process of committing
+2026-12-11 14:47:31 INFO  LocalJobRunner:634 - Records R/W=725192/1
+2026-12-11 14:47:31 INFO  Task:1380 - Task 'attempt_local1672966081_0001_m_000004_0' done.
+2026-12-11 14:47:31 INFO  Task:1276 - Final Counters for attempt_local1672966081_0001_m_000004_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=1743079
+		FILE: Number of bytes written=2478370
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=168427520
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=13
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=725902
+		Map output records=725192
+		Map output bytes=9672056
+		Map output materialized bytes=130
+		Input split bytes=95
+		Combine input records=725192
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=7
+		Total committed heap usage (bytes)=416284672
+	Events
+		Malformed=710
+	File Input Format Counters 
+		Bytes Read=33685504
+2026-12-11 14:47:31 INFO  LocalJobRunner:277 - Finishing task: attempt_local1672966081_0001_m_000004_0
+2026-12-11 14:47:31 INFO  LocalJobRunner:252 - Starting task: attempt_local1672966081_0001_m_000005_0
+2026-12-11 14:47:31 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:31 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:31 INFO  Task:626 -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-11 14:47:31 INFO  MapTask:498 - Processing split: hdfs://namenode:9000/data/events/events.csv:167772160+33554432
+2026-12-11 14:47:31 INFO  MapTask:452 - numReduceTasks: 1
+2026-12-11 14:47:31 INFO  MapTask:1230 - (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-11 14:47:31 INFO  MapTask:1023 - mapreduce.task.io.sort.mb: 100
+2026-12-11 14:47:31 INFO  MapTask:1024 - soft limit at 83886080
+2026-12-11 14:47:31 INFO  MapTask:1025 - bufstart = 0; bufvoid = 104857600
+2026-12-11 14:47:31 INFO  MapTask:1026 - kvstart = 26214396; length = 6553600
+2026-12-11 14:47:31 INFO  MapTask:410 - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-11 14:47:31 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, mapper]
+2026-12-11 14:47:31 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:31 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:31 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:31 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:31 INFO  PipeMapRed:396 - Records R/W=8503/1
+2026-12-11 14:47:31 INFO  PipeMapRed:554 - R/W/S=10000/4900/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:31 INFO  PipeMapRed:554 - R/W/S=100000/93462/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:32 INFO  PipeMapRed:554 - R/W/S=200000/193744/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:32 INFO  PipeMapRed:554 - R/W/S=300000/292514/0 in:300000=300000/1 [rec/s] out:292514=292514/1 [rec/s]
+2026-12-11 14:47:32 INFO  PipeMapRed:554 - R/W/S=400000/393225/0 in:400000=400000/1 [rec/s] out:393225=393225/1 [rec/s]
+2026-12-11 14:47:32 INFO  PipeMapRed:554 - R/W/S=500000/496379/0 in:500000=500000/1 [rec/s] out:496379=496379/1 [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=600000/594669/0 in:600000=600000/1 [rec/s] out:594669=594669/1 [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=700000/692903/0 in:700000=700000/1 [rec/s] out:692903=692903/1 [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:33 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:33 INFO  LocalJobRunner:634 - 
+2026-12-11 14:47:33 INFO  MapTask:1487 - Starting flush of map output
+2026-12-11 14:47:33 INFO  MapTask:1509 - Spilling map output
+2026-12-11 14:47:33 INFO  MapTask:1510 - bufstart = 0; bufend = 9671660; bufvoid = 104857600
+2026-12-11 14:47:33 INFO  MapTask:1512 - kvstart = 26214396(104857584); kvend = 23313448(93253792); length = 2900949/6553600
+2026-12-11 14:47:33 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, combiner]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=500000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:33 INFO  PipeMapRed:554 - R/W/S=600000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:34 INFO  PipeMapRed:554 - R/W/S=700000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:34 INFO  PipeMapRed:396 - Records R/W=725238/1
+2026-12-11 14:47:34 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:34 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:34 INFO  MapTask:1710 - Finished spill 0
+2026-12-11 14:47:34 INFO  Task:1244 - Task:attempt_local1672966081_0001_m_000005_0 is done. And is in the process of committing
+2026-12-11 14:47:34 INFO  LocalJobRunner:634 - Records R/W=725238/1
+2026-12-11 14:47:34 INFO  Task:1380 - Task 'attempt_local1672966081_0001_m_000005_0' done.
+2026-12-11 14:47:34 INFO  Task:1276 - Final Counters for attempt_local1672966081_0001_m_000005_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=1743767
+		FILE: Number of bytes written=2478532
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=202113024
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=15
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=725924
+		Map output records=725238
+		Map output bytes=9671660
+		Map output materialized bytes=130
+		Input split bytes=95
+		Combine input records=725238
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=8
+		Total committed heap usage (bytes)=416284672
+	Events
+		Malformed=686
+	File Input Format Counters 
+		Bytes Read=33685504
+2026-12-11 14:47:34 INFO  LocalJobRunner:277 - Finishing task: attempt_local1672966081_0001_m_000005_0
+2026-12-11 14:47:34 INFO  LocalJobRunner:252 - Starting task: attempt_local1672966081_0001_m_000006_0
+2026-12-11 14:47:34 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:34 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:34 INFO  Task:626 -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-11 14:47:34 INFO  MapTask:498 - Processing split: hdfs://namenode:9000/data/events/events.csv:201326592+18874402
+2026-12-11 14:47:34 INFO  MapTask:452 - numReduceTasks: 1
+2026-12-11 14:47:34 INFO  MapTask:1230 - (EQUATOR) 0 kvi 26214396(104857584)
+2026-12-11 14:47:34 INFO  MapTask:1023 - mapreduce.task.io.sort.mb: 100
+2026-12-11 14:47:34 INFO  MapTask:1024 - soft limit at 83886080
+2026-12-11 14:47:34 INFO  MapTask:1025 - bufstart = 0; bufvoid = 104857600
+2026-12-11 14:47:34 INFO  MapTask:1026 - kvstart = 26214396; length = 6553600
+2026-12-11 14:47:34 INFO  MapTask:410 - Map output collector class = org.apache.hadoop.mapred.MapTask$MapOutputBuffer
+2026-12-11 14:47:34 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, mapper]
+2026-12-11 14:47:34 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:34 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:34 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:34 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:34 INFO  PipeMapRed:396 - Records R/W=8503/1
+2026-12-11 14:47:34 INFO  PipeMapRed:554 - R/W/S=10000/1/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:34 INFO  PipeMapRed:554 - R/W/S=100000/93352/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:34 INFO  PipeMapRed:554 - R/W/S=200000/196175/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=300000/294924/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=400000/393231/0 in:400000=400000/1 [rec/s] out:393231=393231/1 [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:35 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:35 INFO  LocalJobRunner:634 - 
+2026-12-11 14:47:35 INFO  MapTask:1487 - Starting flush of map output
+2026-12-11 14:47:35 INFO  MapTask:1509 - Spilling map output
+2026-12-11 14:47:35 INFO  MapTask:1510 - bufstart = 0; bufend = 5439458; bufvoid = 104857600
+2026-12-11 14:47:35 INFO  MapTask:1512 - kvstart = 26214396(104857584); kvend = 24582572(98330288); length = 1631825/6553600
+2026-12-11 14:47:35 INFO  Job:1754 -  map 86% reduce 0%
+2026-12-11 14:47:35 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, combiner]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=100/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=1000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=10000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=100000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=200000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=300000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:554 - R/W/S=400000/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:35 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:35 INFO  PipeMapRed:396 - Records R/W=407957/1
+2026-12-11 14:47:35 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:35 INFO  MapTask:1710 - Finished spill 0
+2026-12-11 14:47:35 INFO  Task:1244 - Task:attempt_local1672966081_0001_m_000006_0 is done. And is in the process of committing
+2026-12-11 14:47:35 INFO  LocalJobRunner:634 - Records R/W=407957/1
+2026-12-11 14:47:35 INFO  Task:1380 - Task 'attempt_local1672966081_0001_m_000006_0' done.
+2026-12-11 14:47:35 INFO  Task:1276 - Final Counters for attempt_local1672966081_0001_m_000006_0: Counters: 25
+	File System Counters
+		FILE: Number of bytes read=1743943
+		FILE: Number of bytes written=2478692
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=220987426
+		HDFS: Number of bytes written=0
+		HDFS: Number of read operations=17
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=1
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=408353
+		Map output records=407957
+		Map output bytes=5439458
+		Map output materialized bytes=128
+		Input split bytes=95
+		Combine input records=407957
+		Combine output records=5
+		Spilled Records=5
+		Failed Shuffles=0
+		Merged Map outputs=0
+		GC time elapsed (ms)=14
+		Total committed heap usage (bytes)=416284672
+	Events
+		Malformed=396
+	File Input Format Counters 
+		Bytes Read=18874402
+2026-12-11 14:47:35 INFO  LocalJobRunner:277 - Finishing task: attempt_local1672966081_0001_m_000006_0
+2026-12-11 14:47:35 INFO  LocalJobRunner:486 - map task executor complete.
+2026-12-11 14:47:35 INFO  LocalJobRunner:478 - Waiting for reduce tasks
+2026-12-11 14:47:35 INFO  LocalJobRunner:330 - Starting task: attempt_local1672966081_0001_r_000000_0
+2026-12-11 14:47:35 INFO  FileOutputCommitter:142 - File Output Committer Algorithm version is 2
+2026-12-11 14:47:35 INFO  FileOutputCommitter:157 - FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+2026-12-11 14:47:35 INFO  Task:626 -  Using ResourceCalculatorProcessTree : [ ]
+2026-12-11 14:47:35 INFO  ReduceTask:363 - Using ShuffleConsumerPlugin: org.apache.hadoop.mapreduce.task.reduce.Shuffle@2a51122b
+2026-12-11 14:47:35 WARN  MetricsSystemImpl:151 - JobTracker metrics system already initialized!
+2026-12-11 14:47:35 INFO  MergeManagerImpl:208 - MergerManager: memoryLimit=719323136, maxSingleShuffleLimit=179830784, mergeThreshold=474753280, ioSortFactor=10, memToMemMergeOutputsThreshold=10
+2026-12-11 14:47:35 INFO  EventFetcher:61 - attempt_local1672966081_0001_r_000000_0 Thread started: EventFetcher for fetching Map Completion Events
+2026-12-11 14:47:35 INFO  LocalFetcher:147 - localfetcher#1 about to shuffle output of map attempt_local1672966081_0001_m_000006_0 decomp: 124 len: 128 to MEMORY
+2026-12-11 14:47:35 INFO  InMemoryMapOutput:94 - Read 124 bytes from map-output for attempt_local1672966081_0001_m_000006_0
+2026-12-11 14:47:35 INFO  MergeManagerImpl:323 - closeInMemoryFile -> map-output of size: 124, inMemoryMapOutputs.size() -> 1, commitMemory -> 0, usedMemory ->124
+2026-12-11 14:47:35 INFO  LocalFetcher:147 - localfetcher#1 about to shuffle output of map attempt_local1672966081_0001_m_000002_0 decomp: 126 len: 130 to MEMORY
+2026-12-11 14:47:35 INFO  InMemoryMapOutput:94 - Read 126 bytes from map-output for attempt_local1672966081_0001_m_000002_0
+2026-12-11 14:47:35 INFO  MergeManagerImpl:323 - closeInMemoryFile -> map-output of size: 126, inMemoryMapOutputs.size() -> 2, commitMemory -> 124, usedMemory ->250
+2026-12-11 14:47:35 INFO  LocalFetcher:147 - localfetcher#1 about to shuffle output of map attempt_local1672966081_0001_m_000005_0 decomp: 126 len: 130 to MEMORY
+2026-12-11 14:47:35 INFO  InMemoryMapOutput:94 - Read 126 bytes from map-output for attempt_local1672966081_0001_m_000005_0
+2026-12-11 14:47:35 INFO  MergeManagerImpl:323 - closeInMemoryFile -> map-output of size: 126, inMemoryMapOutputs.size() -> 3, commitMemory -> 250, usedMemory ->376
+2026-12-11 14:47:35 INFO  LocalFetcher:147 - localfetcher#1 about to shuffle output of map attempt_local1672966081_0001_m_000004_0 decomp: 126 len: 130 to MEMORY
+2026-12-11 14:47:35 INFO  InMemoryMapOutput:94 - Read 126 bytes from map-output for attempt_local1672966081_0001_m_000004_0
+2026-12-11 14:47:35 INFO  MergeManagerImpl:323 - closeInMemoryFile -> map-output of size: 126, inMemoryMapOutputs.size() -> 4, commitMemory -> 376, usedMemory ->502
+2026-12-11 14:47:35 INFO  LocalFetcher:147 - localfetcher#1 about to shuffle output of map attempt_local1672966081_0001_m_000001_0 decomp: 126 len: 130 to MEMORY
+2026-12-11 14:47:35 INFO  InMemoryMapOutput:94 - Read 126 bytes from map-output for attempt_local1672966081_0001_m_000001_0
+2026-12-11 14:47:35 INFO  MergeManagerImpl:323 - closeInMemoryFile -> map-output of size: 126, inMemoryMapOutputs.size() -> 5, commitMemory -> 502, usedMemory ->628
+2026-12-11 14:47:35 INFO  LocalFetcher:147 - localfetcher#1 about to shuffle output of map attempt_local1672966081_0001_m_000000_0 decomp: 126 len: 130 to MEMORY
+2026-12-11 14:47:35 INFO  InMemoryMapOutput:94 - Read 126 bytes from map-output for attempt_local1672966081_0001_m_000000_0
+2026-12-11 14:47:35 INFO  MergeManagerImpl:323 - closeInMemoryFile -> map-output of size: 126, inMemoryMapOutputs.size() -> 6, commitMemory -> 628, usedMemory ->754
+2026-12-11 14:47:35 INFO  LocalFetcher:147 - localfetcher#1 about to shuffle output of map attempt_local1672966081_0001_m_000003_0 decomp: 126 len: 130 to MEMORY
+2026-12-11 14:47:35 INFO  InMemoryMapOutput:94 - Read 126 bytes from map-output for attempt_local1672966081_0001_m_000003_0
+2026-12-11 14:47:35 INFO  MergeManagerImpl:323 - closeInMemoryFile -> map-output of size: 126, inMemoryMapOutputs.size() -> 7, commitMemory -> 754, usedMemory ->880
+2026-12-11 14:47:35 INFO  EventFetcher:76 - EventFetcher is interrupted.. Returning
+2026-12-11 14:47:35 INFO  LocalJobRunner:634 - 7 / 7 copied.
+2026-12-11 14:47:35 INFO  MergeManagerImpl:699 - finalMerge called with 7 in-memory map-outputs and 0 on-disk map-outputs
+2026-12-11 14:47:35 INFO  Merger:607 - Merging 7 sorted segments
+2026-12-11 14:47:35 INFO  Merger:706 - Down to the last merge-pass, with 7 segments left of total size: 782 bytes
+2026-12-11 14:47:35 INFO  MergeManagerImpl:768 - Merged 7 segments, 880 bytes to disk to satisfy reduce memory limit
+2026-12-11 14:47:35 INFO  MergeManagerImpl:798 - Merging 1 files, 872 bytes from disk
+2026-12-11 14:47:35 INFO  MergeManagerImpl:813 - Merging 0 segments, 0 bytes from memory into reduce
+2026-12-11 14:47:35 INFO  Merger:607 - Merging 1 sorted segments
+2026-12-11 14:47:35 INFO  Merger:706 - Down to the last merge-pass, with 1 segments left of total size: 854 bytes
+2026-12-11 14:47:35 INFO  LocalJobRunner:634 - 7 / 7 copied.
+2026-12-11 14:47:35 INFO  PipeMapRed:199 - PipeMapRed exec [/opt/hadoop/././eventsjob, reducer]
+2026-12-11 14:47:35 INFO  deprecation:1462 - mapred.job.tracker is deprecated. Instead, use mapreduce.jobtracker.address
+2026-12-11 14:47:35 INFO  deprecation:1462 - mapred.map.tasks is deprecated. Instead, use mapreduce.job.maps
+2026-12-11 14:47:36 INFO  PipeMapRed:554 - R/W/S=1/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:36 INFO  PipeMapRed:554 - R/W/S=10/0/0 in:NA [rec/s] out:NA [rec/s]
+2026-12-11 14:47:36 INFO  PipeMapRed:466 - MRErrorThread done
+2026-12-11 14:47:36 INFO  PipeMapRed:396 - Records R/W=35/1
+2026-12-11 14:47:36 INFO  PipeMapRed:544 - mapRedFinished
+2026-12-11 14:47:36 INFO  Task:1244 - Task:attempt_local1672966081_0001_r_000000_0 is done. And is in the process of committing
+2026-12-11 14:47:36 INFO  LocalJobRunner:634 - 7 / 7 copied.
+2026-12-11 14:47:36 INFO  Task:1421 - Task attempt_local1672966081_0001_r_000000_0 is allowed to commit now
+2026-12-11 14:47:36 INFO  FileOutputCommitter:614 - Saved output of task 'attempt_local1672966081_0001_r_000000_0' to hdfs://namenode:9000/data/mr/out-combiner
+2026-12-11 14:47:36 INFO  LocalJobRunner:634 - Records R/W=35/1 > reduce
+2026-12-11 14:47:36 INFO  Task:1380 - Task 'attempt_local1672966081_0001_r_000000_0' done.
+2026-12-11 14:47:36 INFO  Task:1276 - Final Counters for attempt_local1672966081_0001_r_000000_0: Counters: 30
+	File System Counters
+		FILE: Number of bytes read=1745947
+		FILE: Number of bytes written=2479564
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=220987426
+		HDFS: Number of bytes written=120
+		HDFS: Number of read operations=22
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=3
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=5
+		Reduce shuffle bytes=908
+		Reduce input records=35
+		Reduce output records=5
+		Spilled Records=35
+		Shuffled Maps =7
+		Failed Shuffles=0
+		Merged Map outputs=7
+		GC time elapsed (ms)=0
+		Total committed heap usage (bytes)=416284672
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Output Format Counters 
+		Bytes Written=120
+2026-12-11 14:47:36 INFO  LocalJobRunner:353 - Finishing task: attempt_local1672966081_0001_r_000000_0
+2026-12-11 14:47:36 INFO  LocalJobRunner:486 - reduce task executor complete.
+2026-12-11 14:47:36 INFO  Job:1754 -  map 100% reduce 100%
+2026-12-11 14:47:37 INFO  Job:1765 - Job job_local1672966081_0001 completed successfully
+2026-12-11 14:47:37 INFO  Job:1772 - Counters: 37
+	File System Counters
+		FILE: Number of bytes read=13942172
+		FILE: Number of bytes written=19827018
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=1149370436
+		HDFS: Number of bytes written=120
+		HDFS: Number of read operations=99
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=10
+		HDFS: Number of bytes read erasure-coded=0
+	Map-Reduce Framework
+		Map input records=4787776
+		Map output records=4783122
+		Map output bytes=63793136
+		Map output materialized bytes=908
+		Input split bytes=665
+		Combine input records=4783122
+		Combine output records=35
+		Reduce input groups=5
+		Reduce shuffle bytes=908
+		Reduce input records=35
+		Reduce output records=5
+		Spilled Records=70
+		Shuffled Maps =7
+		Failed Shuffles=0
+		Merged Map outputs=7
+		GC time elapsed (ms)=219
+		Total committed heap usage (bytes)=3012558848
+	Events
+		Malformed=4654
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=220987426
+	File Output Format Counters 
+		Bytes Written=120
+2026-12-11 14:47:37 INFO  StreamJob:1029 - Output directory: /data/mr/out-combiner

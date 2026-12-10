@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="configuration.xsl"?>
+<!--
+  core-site.xml для HDFS-кластера из трёх частей.
+  Файл монтируется в /opt/hadoop/etc/hadoop/ поверх дефолтного.
+
+  Про env-переменные вида HDFS_CONF_*: в образе apache/hadoop:3.4.3
+  конвертер /opt/envtoconf.py падает на них с
+  "ValueError: too many values to unpack" (баг в to_conf), поэтому
+  конфигурация задана обычными XML-файлами — так она ещё и видна в репозитории.
+-->
+<configuration>
+    <!-- Адрес NameNode, по которому клиенты (и DataNode) находят кластер -->
+    <property>
+        <name>fs.defaultFS</name>
+        <value>hdfs://namenode:9000</value>
+    </property>
+
+    <!-- Владелец файлов, созданных через веб-интерфейс -->
+    <property>
+        <name>hadoop.http.staticuser.user</name>
+        <value>root</value>
+    </property>
+
+    <!-- Буфер чтения/записи: 128 КБ вместо дефолтных 4 КБ -->
+    <property>
+        <name>io.file.buffer.size</name>
+        <value>131072</value>
+    </property>
+</configuration>

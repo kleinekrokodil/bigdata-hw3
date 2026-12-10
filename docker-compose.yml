@@ -1,0 +1,141 @@
+name: bigdata-hw3
+
+# docker compose up -d --build поднимает все три части сразу.
+# Первый запуск качает образы (hadoop ~750 МБ), генерирует 210 МБ данных
+# и прогоняет две MapReduce-задачи — это 5-10 минут.
+
+x-hadoop: &hadoop
+  build:
+    context: .
+    target: hadoop
+  image: bigdata-hw3-hadoop:local
+  # В образе apache/hadoop пользователь не root, а init-скриптам нужно писать
+  # в /hadoop/dfs/* на named volume-ах.
+  user: "0:0"
+  env_file:
+    - ./part1-hadoop/conf/hadoop.env
+  restart: unless-stopped
+
+services:
+  namenode:
+    <<: *hadoop
+    container_name: hw-namenode
+    hostname: namenode
+    command: ["bash", "/opt/hw/scripts/start-namenode.sh"]
+    ports:
+      - "9870:9870"
+    volumes:
+      - ./results:/results
+      - ./part1-hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./part1-hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - namenode-data:/hadoop/dfs/name
+    healthcheck:
+      # ждём, пока откроется HTTP-порт NameNode (9870)
+      test: ["CMD-SHELL", "bash -c '</dev/tcp/127.0.0.1/9870'"]
+      interval: 5s
+      timeout: 3s
+      retries: 40
+      start_period: 45s
+
+  datanode1:
+    <<: *hadoop
+    container_name: hw-datanode1
+    hostname: datanode1
+    command: ["bash", "/opt/hw/scripts/start-datanode.sh"]
+    depends_on:
+      namenode:
+        condition: service_started
+    volumes:
+      - ./results:/results
+      - ./part1-hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./part1-hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - datanode1-data:/hadoop/dfs/data
+
+  datanode2:
+    <<: *hadoop
+    container_name: hw-datanode2
+    hostname: datanode2
+    command: ["bash", "/opt/hw/scripts/start-datanode.sh"]
+    depends_on:
+      namenode:
+        condition: service_started
+    volumes:
+      - ./results:/results
+      - ./part1-hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./part1-hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - datanode2-data:/hadoop/dfs/data
+
+  datanode3:
+    <<: *hadoop
+    container_name: hw-datanode3
+    hostname: datanode3
+    command: ["bash", "/opt/hw/scripts/start-datanode.sh"]
+    depends_on:
+      namenode:
+        condition: service_started
+    volumes:
+      - ./results:/results
+      - ./part1-hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./part1-hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - datanode3-data:/hadoop/dfs/data
+
+  # Одноразовый init-сервис: генерация CSV и загрузка в HDFS.
+
+  hdfs-init:
+    <<: *hadoop
+    container_name: hw-hdfs-init
+    command: ["bash", "/opt/hw/scripts/01-init-hdfs.sh"]
+    depends_on:
+      namenode:
+        condition: service_healthy
+      datanode1:
+        condition: service_started
+      datanode2:
+        condition: service_started
+      datanode3:
+        condition: service_started
+    volumes:
+      - ./results:/results
+      - ./part1-hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./part1-hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+    restart: "no"
+
+  # Две MapReduce-задачи: с combiner и без. Запускаются после загрузки данных.
+
+  mr-combiner:
+    <<: *hadoop
+    container_name: hw-mr-combiner
+    command: ["bash", "/opt/hw/scripts/02-run-mr.sh", "combiner"]
+    depends_on:
+      hdfs-init:
+        condition: service_completed_successfully
+    volumes:
+      - ./results:/results
+      - ./part1-hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./part1-hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+    restart: "no"
+
+  mr-nocombiner:
+    <<: *hadoop
+    container_name: hw-mr-nocombiner
+    command: ["bash", "/opt/hw/scripts/02-run-mr.sh", "nocombiner"]
+    # Запускаем строго после первой задачи: две Streaming-джобы одновременно
+    # на ноутбуке конкурируют за память, а сравнение счётчиков так нагляднее.
+    depends_on:
+      hdfs-init:
+        condition: service_completed_successfully
+      mr-combiner:
+        condition: service_completed_successfully
+    volumes:
+      - ./results:/results
+      - ./part1-hadoop/conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./part1-hadoop/conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+    restart: "no"
+
+  # ---------------------------------------------------------------- часть 2
+
+volumes:
+  namenode-data:
+  datanode1-data:
+  datanode2-data:
+  datanode3-data:

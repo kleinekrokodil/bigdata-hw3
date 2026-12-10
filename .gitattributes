@@ -1,0 +1,11 @@
+# Скрипты, которые запускаются внутри Linux-контейнеров,
+# обязаны иметь LF: с CRLF bash падает на "$'\r': command not found".
+* text=auto
+
+*.sh   text eol=lf
+Dockerfile text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.conf text eol=lf
+*.sql  text eol=lf
+*.env  text eol=lf
