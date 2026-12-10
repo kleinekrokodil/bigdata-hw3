@@ -134,8 +134,47 @@ services:
 
   # ---------------------------------------------------------------- часть 2
 
+  clickhouse:
+    image: clickhouse/clickhouse-server:26.11.16.15
+    container_name: hw-clickhouse
+    hostname: clickhouse
+    ports:
+      - "8123:8123" # HTTP
+      - "9000:9000" # нативный протокол
+    environment:
+      # Пароль default не должен быть пустым — это требование задания.
+      CLICKHOUSE_USER: default
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:-hw3_default_pass}
+      # Разрешает пользователю default создавать других пользователей
+      # и квоты из SQL (02_users.sql).
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "1"
+      CLICKHOUSE_DB: default
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
+    volumes:
+      - clickhouse-data:/var/lib/clickhouse
+      # init-скрипты применяются по алфавиту при первом старте
+      - ./part2-clickhouse/initdb.d:/docker-entrypoint-initdb.d:ro
+      # запросы для скриншотов лежат рядом и не копируются внутрь образа
+      - ./part2-clickhouse/queries:/queries:ro
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "clickhouse-client --user \"$$CLICKHOUSE_USER\" --password \"$$CLICKHOUSE_PASSWORD\" --query 'SELECT 1'",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 60
+      start_period: 30s
+
+  # ---------------------------------------------------------------- часть 3
+
 volumes:
   namenode-data:
   datanode1-data:
   datanode2-data:
   datanode3-data:
+  clickhouse-data:
